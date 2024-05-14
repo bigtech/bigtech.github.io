@@ -1,1 +1,8 @@
+frame-ancestors 'self';block-all-mixed-content;default-src 'self';script-src 'self' 'report-sample' 'unsafe-inline' 'unsafe-eval' https://js.authorize.net;style-src 'self' 'report-sample' 'unsafe-inline';object-src 'none';frame-src 'self';child-src 'self';img-src 'self';font-src 'self';connect-src 'self';manifest-src 'self';base-uri 'self';form-action 'self';media-src 'self';prefetch-src 'self';worker-src 'self';
+
+
+https://report-uri.com/home/generate
+
+https://addons.mozilla.org/en-US/firefox/addon/content-security-policy-gen/
+
 {"ForecastList":[{"UID":20230326,"Scope":"Week","Value":0.2628091},{"UID":20230301,"Scope":"Month","Value":3.7252316},{"UID":20230101,"Scope":"Quarter","Value":-1.4037913}],"RunDate":"2023-03-28T04:03:35.000Z","MaxReportDate":"2023-03-27T12:00:00.000Z"}
