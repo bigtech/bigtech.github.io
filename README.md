@@ -1,2 +1,0 @@
-# bigtech.github.io
-Website
